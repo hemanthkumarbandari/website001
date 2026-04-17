@@ -10,7 +10,7 @@ A modern Next.js web application featuring an interactive restaurant menu with S
 - 📱 **Responsive Design** - Mobile-friendly interface with Tailwind CSS
 - 🗄️ **Database Integration** - Supabase for menu and order management
 - ⚡ **Next.js 14** - Latest React framework with server components
-- 🎨 **Professional Animations** - Smooth rotations, floating effects, and transitions
+- 🎨 **Professional Animations** - Smooth rotations, floating effects, and transitions.
 
 ## Project Structure
 
